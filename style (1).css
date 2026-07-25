@@ -1,0 +1,321 @@
+/* =====================================
+   NEON SNAKE
+   STYLE.CSS
+   PRO CYBER DESIGN
+===================================== */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    radial-gradient(circle,#16213e,#000);
+
+    color:white;
+
+}
+
+
+
+/* MAIN BOX */
+
+.game-container{
+
+    width:95%;
+    max-width:500px;
+
+    padding:20px;
+
+    text-align:center;
+
+    background:rgba(0,0,0,0.75);
+
+    border:2px solid #00ffff;
+
+    border-radius:25px;
+
+    box-shadow:
+
+    0 0 20px #00ffff,
+
+    0 0 50px #0066ff;
+
+}
+
+
+
+/* TITLE */
+
+h1{
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+    color:#00ffff;
+
+    text-shadow:
+
+    0 0 10px #00ffff,
+
+    0 0 25px #00ffff;
+
+}
+
+
+
+/* SCORE PANEL */
+
+.stats{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:20px;
+
+}
+
+
+.stats div{
+
+    min-width:90px;
+
+    padding:10px;
+
+    background:#050505;
+
+    border-radius:12px;
+
+    border:1px solid #00ff88;
+
+    color:#00ff88;
+
+    box-shadow:
+
+    0 0 10px #00ff88;
+
+}
+
+
+
+/* GAME CANVAS */
+
+canvas{
+
+    width:100%;
+
+    max-width:400px;
+
+    height:auto;
+
+    background:#000;
+
+    border:3px solid #ff00ff;
+
+    border-radius:15px;
+
+    box-shadow:
+
+    0 0 20px #ff00ff,
+
+    inset 0 0 20px #ff00ff;
+
+}
+
+
+
+/* START / PAUSE BUTTONS */
+
+.buttons{
+
+    margin-top:20px;
+
+}
+
+
+button{
+
+    width:140px;
+
+    height:55px;
+
+    margin:8px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:#050505;
+
+    border:2px solid #00ffff;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    box-shadow:
+
+    0 0 15px #00ffff;
+
+}
+
+
+
+button:active{
+
+    transform:scale(0.9);
+
+    background:#00ffff;
+
+    color:black;
+
+}
+
+
+
+/* JOYSTICK */
+
+.controls{
+
+    margin-top:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+
+.controls div{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+
+.controls button{
+
+    width:75px;
+
+    height:65px;
+
+    margin:7px;
+
+    font-size:30px;
+
+    border-radius:20px;
+
+}
+
+
+
+/* GAME OVER */
+
+#gameOver{
+
+    display:none;
+
+    position:fixed;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    padding:35px;
+
+    background:#000;
+
+    border:3px solid red;
+
+    border-radius:20px;
+
+    box-shadow:
+
+    0 0 30px red;
+
+}
+
+
+
+#gameOver h2{
+
+    color:red;
+
+    font-size:35px;
+
+    text-shadow:
+
+    0 0 20px red;
+
+}
+
+
+
+/* PHONE OPTIMIZATION */
+
+@media(max-width:500px){
+
+
+    h1{
+
+        font-size:30px;
+
+    }
+
+
+    .game-container{
+
+        padding:15px;
+
+    }
+
+
+    .stats div{
+
+        font-size:14px;
+
+        min-width:80px;
+
+    }
+
+
+    .controls button{
+
+        width:80px;
+
+        height:70px;
+
+        font-size:32px;
+
+    }
+
+
+}

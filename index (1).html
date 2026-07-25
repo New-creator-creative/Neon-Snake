@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Neon Snake</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>🐍 NEON SNAKE</h1>
+
+
+        <!-- Statistikalar -->
+        <div class="stats">
+
+            <div id="score">
+                Score: 0
+            </div>
+
+            <div id="level">
+                Level: 1
+            </div>
+
+            <div id="coins">
+                Coins: 0
+            </div>
+
+            <div id="highScore">
+                Best: 0
+            </div>
+
+        </div>
+
+
+        <!-- O'yin maydoni -->
+        <canvas 
+            id="game"
+            width="400"
+            height="400">
+        </canvas>
+
+
+        <!-- Tugmalar -->
+        <div class="buttons">
+
+            <button onclick="restartGame()">
+                🔄 Restart
+            </button>
+
+            <button 
+                id="pauseBtn"
+                onclick="pauseGame()">
+                ⏸ Pause
+            </button>
+
+        </div>
+
+
+        <!-- Telefon boshqaruvi -->
+
+        <div class="controls">
+
+            <button onclick="changeDirection('up')">
+                ⬆️
+            </button>
+
+            <div>
+                <button onclick="changeDirection('left')">
+                    ⬅️
+                </button>
+
+                <button onclick="changeDirection('down')">
+                    ⬇️
+                </button>
+
+                <button onclick="changeDirection('right')">
+                    ➡️
+                </button>
+            </div>
+
+        </div>
+
+
+        <!-- Game Over -->
+        <div id="gameOver">
+            <h2>GAME OVER</h2>
+            <button onclick="restartGame()">
+                Restart
+            </button>
+        </div>
+
+
+    </div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
